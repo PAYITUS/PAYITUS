@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi! I'm PAYITUS 👋
 
-<!--
-**PAYITUS/PAYITUS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer and tech enthusiast focused on building useful tools, automating tasks, and diving deep into operating systems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 💻 **Environment:** Daily Linux user (especially Debian) and terminal enthusiast.
+- 🐍 **Main Languages:** Python, Bash, and whatever else is needed to get the job done.
+- 🌱 **Currently:** Building open-source projects, improving my Git workflows, and experimenting with system scripts.
+- 📜 **Philosophy:** Firm believer in free software and open licenses (GPL).
+
+---
