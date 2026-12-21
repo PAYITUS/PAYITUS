@@ -11,5 +11,5 @@ I'm a developer and tech enthusiast focused on building useful tools, automating
 - 📜 **Philosophy:** Firm believer in free software and open licenses (GPL).
 
 ---
--PROJECTS LINKS
-**- **[ANIMATOR](https://github.com/PAYITUS/Terminal-animation-in-Python.git)** –**
+### PROJECTS LINKS
+- **[ANIMATOR](https://github.com/PAYITUS/Terminal-animation-in-Python.git)** - ASCII animation menu for the terminal.
