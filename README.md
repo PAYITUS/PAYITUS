@@ -1,3 +1,4 @@
+
 # Hi! I'm PAYITUS 👋
 
 I'm a developer and tech enthusiast focused on building useful tools, automating tasks, and diving deep into operating systems.
@@ -13,3 +14,8 @@ I'm a developer and tech enthusiast focused on building useful tools, automating
 ---
 ### PROJECTS LINKS
 - **[ANIMATOR](https://github.com/PAYITUS/Terminal-animation-in-Python.git)** - ASCII animation menu for the terminal.
+---
+---
+### link to my profile
+- **[PROFILE](https://github.com/PAYITUS)**
+---
